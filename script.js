@@ -159,12 +159,58 @@
     });
 
     // ============================================
+    // Language Switcher Logic
+    // ============================================
+    const langBtns = document.querySelectorAll('.lang-btn');
+    const translateElements = document.querySelectorAll('[data-en]');
+
+    function setLanguage(lang) {
+        // Update HTML lang attribute
+        document.documentElement.lang = lang;
+
+        // Update active button state
+        langBtns.forEach(btn => {
+            if (btn.dataset.lang === lang) {
+                btn.classList.add('active');
+            } else {
+                btn.classList.remove('active');
+            }
+        });
+
+        // Translate all elements
+        translateElements.forEach(el => {
+            const translation = el.getAttribute(`data-${lang}`);
+            if (translation) {
+                // If it contains HTML (like <span class="text-accent">), use innerHTML
+                if (translation.includes('<')) {
+                    el.innerHTML = translation;
+                } else {
+                    el.textContent = translation;
+                }
+            }
+        });
+
+        // Save preference
+        localStorage.setItem('mytaxi-lang', lang);
+    }
+
+    langBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            setLanguage(btn.dataset.lang);
+        });
+    });
+
+    // ============================================
     // Initialize on Page Load
     // ============================================
     document.addEventListener('DOMContentLoaded', () => {
         // Trigger initial scroll check
         handleScroll();
         setActiveNavLink();
+
+        // Check for saved language preference or default to English
+        const savedLang = localStorage.getItem('mytaxi-lang') || 'en';
+        setLanguage(savedLang);
 
         // Add loaded class to body for any CSS transitions
         document.body.classList.add('loaded');

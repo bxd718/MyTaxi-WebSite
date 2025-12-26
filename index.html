@@ -1,22 +1,22 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="MyTaxi - Tecnologia que move mobilidade e serviços. Parceiros da Yango em soluções tecnológicas, operacionais e digitais.">
-    <meta name="keywords" content="MyTaxi, Yango, mobilidade urbana, tecnologia, serviços digitais, Moçambique">
+        content="MyTaxi - Technology that moves mobility and services. Yango partners in technological, operational and digital solutions.">
+    <meta name="keywords" content="MyTaxi, Yango, urban mobility, technology, digital services, Mozambique">
     <meta name="author" content="MyTaxi">
     <meta name="robots" content="index, follow">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="MyTaxi - Tecnologia que move mobilidade e serviços">
-    <meta property="og:description" content="Parceiros da Yango em soluções tecnológicas, operacionais e digitais.">
+    <meta property="og:title" content="MyTaxi - Technology that Moves Mobility and Services">
+    <meta property="og:description" content="Yango partners in technological, operational and digital solutions.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="assets/logo.jpg">
 
-    <title>MyTaxi - Tecnologia que Move Mobilidade e Serviços</title>
+    <title>MyTaxi - Technology that Moves Mobility and Services</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -42,16 +42,17 @@
             <div class="nav__menu" id="nav-menu">
                 <ul class="nav__list">
                     <li class="nav__item">
-                        <a href="#sobre" class="nav__link">Sobre</a>
+                        <a href="#sobre" class="nav__link" data-en="About" data-pt="Sobre">About</a>
                     </li>
                     <li class="nav__item">
-                        <a href="#servicos" class="nav__link">Serviços</a>
+                        <a href="#servicos" class="nav__link" data-en="Services" data-pt="Serviços">Services</a>
                     </li>
                     <li class="nav__item">
-                        <a href="#parceria" class="nav__link">Parceria Yango</a>
+                        <a href="#parceria" class="nav__link" data-en="Yango Partnership" data-pt="Parceria Yango">Yango
+                            Partnership</a>
                     </li>
                     <li class="nav__item">
-                        <a href="#contactos" class="nav__link">Contactos</a>
+                        <a href="#contactos" class="nav__link" data-en="Contact" data-pt="Contactos">Contact</a>
                     </li>
                 </ul>
 
@@ -61,6 +62,13 @@
                         <line x1="6" y1="6" x2="18" y2="18"></line>
                     </svg>
                 </button>
+            </div>
+
+            <!-- Language Switcher -->
+            <div class="lang-switcher">
+                <button class="lang-btn active" id="lang-en" data-lang="en">EN</button>
+                <span class="lang-divider">|</span>
+                <button class="lang-btn" id="lang-pt" data-lang="pt">PT</button>
             </div>
 
             <button class="nav__toggle" id="nav-toggle">
@@ -80,18 +88,23 @@
             <div class="container hero__container">
                 <div class="hero__content animate-fade-up">
                     <img src="assets/logo.jpg" alt="MyTaxi" class="hero__logo">
-                    <h1 class="hero__title">
-                        Tecnologia que move <span class="text-accent">mobilidade</span> e serviços.
+                    <h1 class="hero__title"
+                        data-en="Technology that moves <span class='text-accent'>mobility</span> and services."
+                        data-pt="Tecnologia que move <span class='text-accent'>mobilidade</span> e serviços.">
+                        Technology that moves <span class="text-accent">mobility</span> and services.
                     </h1>
-                    <p class="hero__subtitle">
-                        Parceiros da Yango em soluções tecnológicas, operacionais e digitais.
+                    <p class="hero__subtitle"
+                        data-en="Yango partners in technological, operational and digital solutions."
+                        data-pt="Parceiros da Yango em soluções tecnológicas, operacionais e digitais.">
+                        Yango partners in technological, operational and digital solutions.
                     </p>
                     <div class="hero__buttons">
-                        <a href="#contactos" class="btn btn--primary">
-                            Contactar
+                        <a href="#contactos" class="btn btn--primary" data-en="Contact Us" data-pt="Contactar">
+                            Contact Us
                         </a>
-                        <a href="#parceria" class="btn btn--outline">
-                            Tornar-se Parceiro
+                        <a href="#parceria" class="btn btn--outline" data-en="Become a Partner"
+                            data-pt="Tornar-se Parceiro">
+                            Become a Partner
                         </a>
                     </div>
                 </div>
@@ -111,25 +124,24 @@
             </a>
         </section>
 
-        <!-- Sobre Section -->
+        <!-- About Section -->
         <section class="section section--gray" id="sobre">
             <div class="container">
                 <div class="section__header animate-fade-up">
-                    <span class="section__label">Quem Somos</span>
-                    <h2 class="section__title">Sobre a <span class="text-accent">MyTaxi</span></h2>
+                    <span class="section__label" data-en="Who We Are" data-pt="Quem Somos">Who We Are</span>
+                    <h2 class="section__title" data-en="About <span class='text-accent'>MyTaxi</span>"
+                        data-pt="Sobre a <span class='text-accent'>MyTaxi</span>">About <span
+                            class="text-accent">MyTaxi</span></h2>
                 </div>
 
                 <div class="about animate-fade-up">
                     <div class="about__content">
-                        <p class="about__text about__text--lead">
-                            A MyTaxi é uma empresa de <strong>tecnologia e serviços operacionais</strong>, parceira
-                            estratégica da Yango, especializada na implementação, integração e operação de soluções de
-                            mobilidade urbana e serviços digitais.
-                        </p>
-                        <p class="about__text">
-                            Trabalhamos na interligação entre plataformas globais e necessidades locais, oferecendo
-                            soluções tecnológicas, automação e suporte operacional que transformam a forma como as
-                            pessoas e empresas se conectam.
+                        <p class="about__text about__text--lead"
+                            data-en="MyTaxi is a <strong>technology and operational services</strong> company, a strategic partner of Yango, specialized in the implementation, integration and operation of urban mobility solutions and digital services."
+                            data-pt="A MyTaxi é uma empresa de <strong>tecnologia e serviços operacionais</strong>, parceira estratégica da Yango, especializada na implementação, integração e operação de soluções de mobilidade urbana e serviços digitais.">
+                            MyTaxi is a <strong>technology and operational services</strong> company, a strategic
+                            partner of Yango, specialized in the implementation, integration and operation of urban
+                            mobility solutions and digital services.
                         </p>
                         <div class="about__highlight">
                             <div class="about__highlight-icon">
@@ -138,9 +150,11 @@
                                     <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
                                 </svg>
                             </div>
-                            <p class="about__highlight-text">
-                                A MyTaxi não é apenas transporte — é <strong>tecnologia aplicada à mobilidade</strong> e
-                                serviços digitais.
+                            <p class="about__highlight-text"
+                                data-en="MyTaxi is not just transportation — it's <strong>technology applied to mobility</strong> and digital services."
+                                data-pt="A MyTaxi não é apenas transporte — é <strong>tecnologia aplicada à mobilidade</strong> e serviços digitais.">
+                                MyTaxi is not just transportation — it's <strong>technology applied to mobility</strong>
+                                and digital services.
                             </p>
                         </div>
                     </div>
@@ -156,7 +170,8 @@
                                     </path>
                                 </svg>
                             </div>
-                            <span>Operadora Tecnológica</span>
+                            <span data-en="Technology Operator" data-pt="Operadora Tecnológica">Technology
+                                Operator</span>
                         </div>
                         <div class="about__feature">
                             <div class="about__feature-icon">
@@ -167,7 +182,8 @@
                                     <path d="M6 20v-6"></path>
                                 </svg>
                             </div>
-                            <span>Integradora de Plataformas</span>
+                            <span data-en="Platform Integrator" data-pt="Integradora de Plataformas">Platform
+                                Integrator</span>
                         </div>
                         <div class="about__feature">
                             <div class="about__feature-icon">
@@ -179,7 +195,7 @@
                                     <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
                                 </svg>
                             </div>
-                            <span>Suporte Operacional</span>
+                            <span data-en="Operational Support" data-pt="Suporte Operacional">Operational Support</span>
                         </div>
                         <div class="about__feature">
                             <div class="about__feature-icon">
@@ -189,21 +205,25 @@
                                     <polyline points="8 6 2 12 8 18"></polyline>
                                 </svg>
                             </div>
-                            <span>Automação Digital</span>
+                            <span data-en="Digital Automation" data-pt="Automação Digital">Digital Automation</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Serviços Section -->
+        <!-- Services Section -->
         <section class="section" id="servicos">
             <div class="container">
                 <div class="section__header animate-fade-up">
-                    <span class="section__label">Nossos Serviços</span>
-                    <h2 class="section__title">O Que <span class="text-accent">Fazemos</span></h2>
-                    <p class="section__description">
-                        Soluções tecnológicas completas para mobilidade urbana e serviços digitais.
+                    <span class="section__label" data-en="Our Services" data-pt="Nossos Serviços">Our Services</span>
+                    <h2 class="section__title" data-en="What We <span class='text-accent'>Do</span>"
+                        data-pt="O Que <span class='text-accent'>Fazemos</span>">What We <span
+                            class="text-accent">Do</span></h2>
+                    <p class="section__description"
+                        data-en="Complete technological solutions for urban mobility and digital services."
+                        data-pt="Soluções tecnológicas completas para mobilidade urbana e serviços digitais.">
+                        Complete technological solutions for urban mobility and digital services.
                     </p>
                 </div>
 
@@ -216,46 +236,13 @@
                                 <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
                             </svg>
                         </div>
-                        <h3 class="service-card__title">Mobilidade Urbana</h3>
-                        <p class="service-card__text">
-                            Operação e gestão de serviços de transporte em parceria com a Yango, conectando motoristas e
-                            passageiros.
-                        </p>
-                    </div>
-
-                    <div class="service-card animate-fade-up" style="animation-delay: 0.1s">
-                        <div class="service-card__icon">
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                                <line x1="8" y1="21" x2="16" y2="21"></line>
-                                <line x1="12" y1="17" x2="12" y2="21"></line>
-                            </svg>
-                        </div>
-                        <h3 class="service-card__title">Integração de APIs</h3>
-                        <p class="service-card__text">
-                            Conexão de sistemas e plataformas através de APIs modernas para operações fluidas e
-                            automatizadas.
-                        </p>
-                    </div>
-
-                    <div class="service-card animate-fade-up" style="animation-delay: 0.2s">
-                        <div class="service-card__icon">
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <path d="M12 2v4"></path>
-                                <path d="M12 18v4"></path>
-                                <path d="M4.93 4.93l2.83 2.83"></path>
-                                <path d="M16.24 16.24l2.83 2.83"></path>
-                                <path d="M2 12h4"></path>
-                                <path d="M18 12h4"></path>
-                                <path d="M4.93 19.07l2.83-2.83"></path>
-                                <path d="M16.24 7.76l2.83-2.83"></path>
-                            </svg>
-                        </div>
-                        <h3 class="service-card__title">Automação de Processos</h3>
-                        <p class="service-card__text">
-                            Soluções automatizadas que optimizam operações, reduzem custos e aumentam a eficiência.
+                        <h3 class="service-card__title" data-en="Urban Mobility" data-pt="Mobilidade Urbana">Urban
+                            Mobility</h3>
+                        <p class="service-card__text"
+                            data-en="Transportation service operation and management in partnership with Yango, connecting drivers and passengers."
+                            data-pt="Operação e gestão de serviços de transporte em parceria com a Yango, conectando motoristas e passageiros.">
+                            Transportation service operation and management in partnership with Yango, connecting
+                            drivers and passengers.
                         </p>
                     </div>
 
@@ -268,9 +255,13 @@
                                 </path>
                             </svg>
                         </div>
-                        <h3 class="service-card__title">Comunicação Digital</h3>
-                        <p class="service-card__text">
-                            Integração com WhatsApp e outros canais para comunicação eficiente com clientes e parceiros.
+                        <h3 class="service-card__title" data-en="Digital Communication" data-pt="Comunicação Digital">
+                            Digital Communication</h3>
+                        <p class="service-card__text"
+                            data-en="Integration with WhatsApp and other channels for efficient communication with customers and partners."
+                            data-pt="Integração com WhatsApp e outros canais para comunicação eficiente com clientes e parceiros.">
+                            Integration with WhatsApp and other channels for efficient communication with customers and
+                            partners.
                         </p>
                     </div>
 
@@ -282,46 +273,57 @@
                                 <path d="M9 12l2 2 4-4"></path>
                             </svg>
                         </div>
-                        <h3 class="service-card__title">Gestão Operacional</h3>
-                        <p class="service-card__text">
-                            Suporte completo na gestão de operações, motoristas e frotas com foco em qualidade e
-                            resultados.
+                        <h3 class="service-card__title" data-en="Operational Management" data-pt="Gestão Operacional">
+                            Operational Management</h3>
+                        <p class="service-card__text"
+                            data-en="Complete support in operations, driver and fleet management focused on quality and results."
+                            data-pt="Suporte completo na gestão de operações, motoristas e frotas com foco em qualidade e resultados.">
+                            Complete support in operations, driver and fleet management focused on quality and results.
                         </p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Parceria Yango Section -->
+        <!-- Yango Partnership Section -->
         <section class="section section--dark" id="parceria">
             <div class="container">
                 <div class="partnership animate-fade-up">
                     <div class="partnership__content">
-                        <span class="section__label section__label--light">Parceria Estratégica</span>
-                        <h2 class="partnership__title">
-                            Parceria com a <span class="text-accent">Yango</span>
+                        <span class="section__label section__label--light" data-en="Strategic Partnership"
+                            data-pt="Parceria Estratégica">Strategic Partnership</span>
+                        <h2 class="partnership__title" data-en="Partnership with <span class='text-accent'>Yango</span>"
+                            data-pt="Parceria com a <span class='text-accent'>Yango</span>">
+                            Partnership with <span class="text-accent">Yango</span>
                         </h2>
-                        <p class="partnership__text">
-                            A MyTaxi atua como parceira estratégica da Yango, assegurando implementação local, operação
-                            eficiente e adaptação tecnológica às necessidades do mercado moçambicano.
+                        <p class="partnership__text"
+                            data-en="MyTaxi acts as a strategic partner of Yango, ensuring local implementation, efficient operation and technological adaptation to the needs of the Mozambican market."
+                            data-pt="A MyTaxi atua como parceira estratégica da Yango, assegurando implementação local, operação eficiente e adaptação tecnológica às necessidades do mercado moçambicano.">
+                            MyTaxi acts as a strategic partner of Yango, ensuring local implementation, efficient
+                            operation and technological adaptation to the needs of the Mozambican market.
                         </p>
-                        <p class="partnership__text">
-                            Esta parceria combina a tecnologia global da Yango com o conhecimento local e operacional da
-                            MyTaxi, criando soluções de mobilidade que realmente funcionam.
+                        <p class="partnership__text"
+                            data-en="This partnership combines Yango's global technology with MyTaxi's local and operational knowledge, creating mobility solutions that really work."
+                            data-pt="Esta parceria combina a tecnologia global da Yango com o conhecimento local e operacional da MyTaxi, criando soluções de mobilidade que realmente funcionam.">
+                            This partnership combines Yango's global technology with MyTaxi's local and operational
+                            knowledge, creating mobility solutions that really work.
                         </p>
 
                         <div class="partnership__stats">
                             <div class="partnership__stat">
                                 <span class="partnership__stat-number">100%</span>
-                                <span class="partnership__stat-label">Compromisso Local</span>
+                                <span class="partnership__stat-label" data-en="Local Commitment"
+                                    data-pt="Compromisso Local">Local Commitment</span>
                             </div>
                             <div class="partnership__stat">
                                 <span class="partnership__stat-number">24/7</span>
-                                <span class="partnership__stat-label">Suporte Operacional</span>
+                                <span class="partnership__stat-label" data-en="Operational Support"
+                                    data-pt="Suporte Operacional">Operational Support</span>
                             </div>
                             <div class="partnership__stat">
                                 <span class="partnership__stat-number">∞</span>
-                                <span class="partnership__stat-label">Inovação Contínua</span>
+                                <span class="partnership__stat-label" data-en="Continuous Innovation"
+                                    data-pt="Inovação Contínua">Continuous Innovation</span>
                             </div>
                         </div>
                     </div>
@@ -341,14 +343,15 @@
             </div>
         </section>
 
-        <!-- Contactos Section -->
+        <!-- Contact Section -->
         <section class="section" id="contactos">
             <div class="container">
                 <div class="section__header animate-fade-up">
-                    <span class="section__label">Fale Connosco</span>
-                    <h2 class="section__title">Contactos</h2>
-                    <p class="section__description">
-                        Estamos prontos para ajudar. Entre em contacto connosco.
+                    <span class="section__label" data-en="Get in Touch" data-pt="Fale Connosco">Get in Touch</span>
+                    <h2 class="section__title" data-en="Contact" data-pt="Contactos">Contact</h2>
+                    <p class="section__description" data-en="We're ready to help. Get in touch with us."
+                        data-pt="Estamos prontos para ajudar. Entre em contacto connosco.">
+                        We're ready to help. Get in touch with us.
                     </p>
                 </div>
 
@@ -366,7 +369,7 @@
                             </div>
                             <div class="contact__details">
                                 <span class="contact__label">Email</span>
-                                <a href="mailto:info@mytaxi.co.mz" class="contact__value">info@mytaxi.co.mz</a>
+                                <a href="mailto:aae@ggroups.org" class="contact__value">aae@ggroups.org</a>
                             </div>
                         </div>
 
@@ -380,8 +383,8 @@
                                 </svg>
                             </div>
                             <div class="contact__details">
-                                <span class="contact__label">Telefone</span>
-                                <a href="tel:+258840000000" class="contact__value">+258 84 000 0000</a>
+                                <span class="contact__label" data-en="Phone" data-pt="Telefone">Phone</span>
+                                <a href="tel:+258853293875" class="contact__value">+258 85 329 3875</a>
                             </div>
                         </div>
 
@@ -394,14 +397,14 @@
                             </div>
                             <div class="contact__details">
                                 <span class="contact__label">WhatsApp</span>
-                                <a href="https://wa.me/258840000000" class="contact__value" target="_blank">+258 84 000
-                                    0000</a>
+                                <a href="https://wa.me/258853293875?" class="contact__value" target="_blank">+258 85 329
+                                    3875</a>
                             </div>
                         </div>
                     </div>
 
                     <div class="contact__social">
-                        <span class="contact__social-label">Siga-nos</span>
+                        <span class="contact__social-label" data-en="Follow Us" data-pt="Siga-nos">Follow Us</span>
                         <div class="contact__social-links">
                             <a href="#" class="contact__social-link" aria-label="Facebook" target="_blank">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -444,19 +447,23 @@
             <div class="footer__content">
                 <div class="footer__brand">
                     <img src="assets/logo.jpg" alt="MyTaxi" class="footer__logo">
-                    <p class="footer__tagline">Tecnologia que move mobilidade e serviços.</p>
+                    <p class="footer__tagline" data-en="Technology that moves mobility and services."
+                        data-pt="Tecnologia que move mobilidade e serviços.">Technology that moves mobility and
+                        services.</p>
                 </div>
 
                 <div class="footer__links">
-                    <a href="#sobre">Sobre</a>
-                    <a href="#servicos">Serviços</a>
-                    <a href="#parceria">Parceria</a>
-                    <a href="#contactos">Contactos</a>
+                    <a href="#sobre" data-en="About" data-pt="Sobre">About</a>
+                    <a href="#servicos" data-en="Services" data-pt="Serviços">Services</a>
+                    <a href="#parceria" data-en="Partnership" data-pt="Parceria">Partnership</a>
+                    <a href="#contactos" data-en="Contact" data-pt="Contactos">Contact</a>
                 </div>
             </div>
 
             <div class="footer__bottom">
-                <p>&copy; 2024 MyTaxi. Todos os direitos reservados.</p>
+                <p data-en="&copy; 2025 Edson Langa - MyTaxi. All rights reserved."
+                    data-pt="&copy; 2025 Edson Langa - MyTaxi. Todos os direitos reservados.">&copy; 2025 Edson Langa -
+                    MyTaxi. All rights reserved.</p>
             </div>
         </div>
     </footer>
